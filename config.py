@@ -10,7 +10,7 @@ class Config:
     """配置类"""
     
     # 微信推送配置
-    SCKEY = "SCT73661TA-cPDEfojtywWZ69LxgYtBXWgT"  # Server酱密钥
+    SCKEY = "SCT73661TA-cP***********tBXWgT"  # Server酱密钥（部分隐藏）
     WECHAT_API_URL = "https://sctapi.ftqq.com"
     
     # 抓取配置
