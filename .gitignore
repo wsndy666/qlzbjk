@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+data/app.log
+
+# Config
+*.pem
+.env
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+
+# Build
+build/
+dist/
+*.egg-info/
+MANIFEST
+
+# Test
+.coverage
+.pytest_cache/
+coverage.xml
+htmlcov/
+.nyc_output
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
